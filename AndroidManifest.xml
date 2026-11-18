@@ -137,10 +137,12 @@
             </intent-filter>
         </activity>
 
+        <!-- MOUKLIS_DOWNLOADS_ROUTE_RC1: the public VIEW_DOWNLOADS intent is served by
+             Mouklis File Manager; keep the AOSP Files/picker/providers intact. -->
         <activity-alias android:name=".ViewDownloadsActivity"
                         android:targetActivity=".files.FilesActivity"
                         android:exported="true"
-                        android:enabled="@bool/handle_view_downloads_intent">
+                        android:enabled="false">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW_DOWNLOADS" />
                 <category android:name="android.intent.category.DEFAULT" />
